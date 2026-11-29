@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-28T11:06:43.897Z",
+  "maj": "2026-11-29T11:13:51.530Z",
   "source": "https://premierpadel.com/en/tournaments",
   "tournois": [
     {
@@ -794,7 +794,7 @@
       "ville": "ACAPULCO",
       "pays": "Mexico",
       "date_debut": "2026-11-21",
-      "date_fin": "2026-11-29",
+      "date_fin": "2026-11-30",
       "statut": "en_cours",
       "url_source": "https://premierpadel.com/en/tournaments-detail/mexico-major",
       "resultats": {
