@@ -1,2 +1,2 @@
 // Généré par scripts/generer-pages.js.
-(window.TOURNOIS_INDEX=window.TOURNOIS_INDEX||{})["972"]={"genere_le":"2026-11-23T14:37:43.299Z","source":"Ten'Up (FFT)","periode":{"du":"2026-11-23","au":"2027-02-23"},"dep":"972","tournois":[]};
+(window.TOURNOIS_INDEX=window.TOURNOIS_INDEX||{})["972"]={"genere_le":"2026-11-30T15:26:20.785Z","source":"Ten'Up (FFT)","periode":{"du":"2026-11-30","au":"2027-03-02"},"dep":"972","tournois":[]};
