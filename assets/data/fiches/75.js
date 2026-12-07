@@ -1,0 +1,2 @@
+// Généré par scripts/scrape-tenup.js.
+(window.TOURNOIS_FICHES=window.TOURNOIS_FICHES||{})["75"]={"333931":{"adresse":"115 rue de Castagnary, 75015 PARIS","horaires":null,"balles":"HEAD / Padel Pro S","commentaire":"P100 PADEL15 10h-18h 2 poules de 4 4 têtes de séries quart de finale directement 2 sets de 4 jeux","epreuves":[{"code":"DM","libelle":"DOUBLE MESSIEURS SENIOR","categorie":"P100","cut":"Interdit au top 5000","tarif":30,"tableau":null}]}};
