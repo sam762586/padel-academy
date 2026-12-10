@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-09T15:43:44.449Z",
+  "maj": "2026-12-10T17:28:29.230Z",
   "source": "https://premierpadel.com/en/tournaments",
   "tournois": [
     {
@@ -830,7 +830,7 @@
       "pays": "Spain",
       "date_debut": "2026-12-10",
       "date_fin": "2026-12-13",
-      "statut": "a_venir",
+      "statut": "en_cours",
       "url_source": "https://premierpadel.com/en/tournaments-detail/premier-padel-finals-3",
       "resultats": {
         "hommes": null,
