@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-13T16:52:06.582Z",
+  "maj": "2026-12-14T18:11:15.633Z",
   "source": "https://premierpadel.com/en/tournaments",
   "tournois": [
     {
@@ -830,30 +830,30 @@
       "pays": "Spain",
       "date_debut": "2026-12-10",
       "date_fin": "2026-12-13",
-      "statut": "en_cours",
+      "statut": "termine",
       "url_source": "https://premierpadel.com/en/tournaments-detail/premier-padel-finals-3",
       "resultats": {
         "hommes": {
           "vainqueurs": [
-            "Galan",
-            "Chingotto"
+            "Lebron",
+            "Augsburger"
           ],
           "finalistes": [
-            "Stupaczuk",
-            "Sanz"
+            "Tapia",
+            "Coello"
           ],
-          "score": "7-5 6-4"
+          "score": "7-5 6-7 7-6"
         },
         "femmes": {
           "vainqueurs": [
-            "Icardo Alcorisa",
-            "Jensen"
+            "Josemaria Martin",
+            "Gonzalez Fernandez"
           ],
           "finalistes": [
-            "Araujo",
-            "Ortega Gallego"
+            "Calvo Santamaria",
+            "Fernandez Sanchez"
           ],
-          "score": "6-3 6-1"
+          "score": "6-4 6-2"
         }
       }
     }
