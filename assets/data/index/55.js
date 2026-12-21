@@ -1,2 +1,2 @@
 // Généré par scripts/generer-pages.js.
-(window.TOURNOIS_INDEX=window.TOURNOIS_INDEX||{})["55"]={"genere_le":"2026-12-14T20:57:06.444Z","source":"Ten'Up (FFT)","periode":{"du":"2026-12-14","au":"2027-03-14"},"dep":"55","tournois":[{"id":"325562","nom":"P50 H Commercy","categorie":"P50","club":"COMMERCY TC","ville":"Commercy","cp":"55200","dep":"55","lat":48.75877,"lng":5.58886,"date_debut":"2026-12-18","date_fin":"2026-12-19","sexes":["messieurs"]}]};
+(window.TOURNOIS_INDEX=window.TOURNOIS_INDEX||{})["55"]={"genere_le":"2026-12-21T12:01:43.840Z","source":"Ten'Up (FFT)","periode":{"du":"2026-12-21","au":"2027-03-21"},"dep":"55","tournois":[]};
